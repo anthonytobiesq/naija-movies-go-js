@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAIJA MOVIES</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="app.webmanifest">
+    <link rel="icon" href="images/favicon.png" >
+    <script src="app.js" type="module" defer></script>
+</head>
+<body>
+    <header>
+        <h1><img src="images/logo.png" height="35"  alt="Naija-Movies"> </h1>
+   
+    <nav>
+        <ul>
+            <li><a class="nav-link" href="/">Movies</a></li>
+            <li><a class="nav-link" href="/account/favorites">Favorites</a></li>
+            <li><a class="nav-link" href="account/watchlist">Watchlist</a></li>
+            <li><a class="nav-link" href="/account/">My Account</a></li>
+        </ul>
+    </nav>
+    <div>
+        <form onsubmit="app.search(event)">
+            <input type="text" placeholder="Search for movies...">
+        </form>
+    </div>
+</header>
+    <Main>
+        <home-page></home-page>
+    </Main>
+    <!--Templates-->
+    <template id="template-home">
+        <section class="vertical-scroll" id="top-10">
+            <h2>This Week's Top 10</h2>
+            <ul>
+                <animated-loading data-elements="5"
+                    data-width="150px" data-height="220px">
+                </animated-loading> 
+            </ul>
+        </section>
+        <section class="vertical-scroll" id="random">
+            <h2>Something to watch today</h2>
+            <ul>
+                <animated-loading data-elements="5"
+                    data-width="150px" data-height="220px">
+                </animated-loading> 
+            </ul>
+        </section>
+    </template>
+    <footer>
+        <p>&copy; 2026 Naija Movies. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>
